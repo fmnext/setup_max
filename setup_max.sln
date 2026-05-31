@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "setup_max_2023", "setup_max_2023.vdproj", "{852DAFDB-F02F-4084-558E-CD47C0FDBB5E}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "setup_max_2024", "setup_max_2024.vdproj", "{FD75F078-819C-5373-740A-FBC4378575C2}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "setup_max_2025", "setup_max_2025.vdproj", "{A2F1480F-9FAC-4011-DA61-67345E9B79F9}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "setup_max_2026", "setup_max_2026.vdproj", "{E9FF3F24-882F-0DD7-60D5-74A112B6BF06}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "setup_max_2027", "setup_max_2027.vdproj", "{DE0857F9-7783-AC68-4BC1-F7241C3A03F3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Default = Debug|Default
+		Release|Default = Release|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{852DAFDB-F02F-4084-558E-CD47C0FDBB5E}.Debug|Default.ActiveCfg = Debug
+		{852DAFDB-F02F-4084-558E-CD47C0FDBB5E}.Debug|Default.Build.0 = Debug
+		{852DAFDB-F02F-4084-558E-CD47C0FDBB5E}.Release|Default.ActiveCfg = Release
+		{852DAFDB-F02F-4084-558E-CD47C0FDBB5E}.Release|Default.Build.0 = Release
+		{FD75F078-819C-5373-740A-FBC4378575C2}.Debug|Default.ActiveCfg = Debug
+		{FD75F078-819C-5373-740A-FBC4378575C2}.Debug|Default.Build.0 = Debug
+		{FD75F078-819C-5373-740A-FBC4378575C2}.Release|Default.ActiveCfg = Release
+		{FD75F078-819C-5373-740A-FBC4378575C2}.Release|Default.Build.0 = Release
+		{A2F1480F-9FAC-4011-DA61-67345E9B79F9}.Debug|Default.ActiveCfg = Debug
+		{A2F1480F-9FAC-4011-DA61-67345E9B79F9}.Debug|Default.Build.0 = Debug
+		{A2F1480F-9FAC-4011-DA61-67345E9B79F9}.Release|Default.ActiveCfg = Release
+		{A2F1480F-9FAC-4011-DA61-67345E9B79F9}.Release|Default.Build.0 = Release
+		{E9FF3F24-882F-0DD7-60D5-74A112B6BF06}.Debug|Default.ActiveCfg = Debug
+		{E9FF3F24-882F-0DD7-60D5-74A112B6BF06}.Debug|Default.Build.0 = Debug
+		{E9FF3F24-882F-0DD7-60D5-74A112B6BF06}.Release|Default.ActiveCfg = Release
+		{E9FF3F24-882F-0DD7-60D5-74A112B6BF06}.Release|Default.Build.0 = Release
+		{DE0857F9-7783-AC68-4BC1-F7241C3A03F3}.Debug|Default.ActiveCfg = Debug
+		{DE0857F9-7783-AC68-4BC1-F7241C3A03F3}.Debug|Default.Build.0 = Debug
+		{DE0857F9-7783-AC68-4BC1-F7241C3A03F3}.Release|Default.ActiveCfg = Release
+		{DE0857F9-7783-AC68-4BC1-F7241C3A03F3}.Release|Default.Build.0 = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B7E4E613-0A75-48CE-BDEC-B09A8B849D6C}
+	EndGlobalSection
+EndGlobal
